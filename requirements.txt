@@ -1,0 +1,8 @@
+torch
+numpy
+tiktoken
+datasets
+transformers
+tqdm
+jupyter
+ipykernel

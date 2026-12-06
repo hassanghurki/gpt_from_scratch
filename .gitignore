@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated dataset shards (regenerate with `python src/fineweb.py`)
+data/edu_fineweb_mini/
+*.npy
+
+# Model checkpoints & logs
+*.pt
+*.pth
+*.ckpt
+logs/
